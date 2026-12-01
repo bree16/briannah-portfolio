@@ -222,6 +222,12 @@ type WorkDoc = {
 
 const PAPERS: WorkDoc[] = [
   {
+    title: 'The Digital Power Grid: How Agentic AI Already Runs Your Life, With and Without Your Oversight, and What You Can Still Do About It',
+    meta: 'COVA CCI Undergraduate Cybersecurity Research · Dec 2026',
+    file: '/works/greene-cova-cci-research-paper.pdf',
+    format: 'PDF',
+  },
+  {
     title: 'Security Policy Paper',
     meta: 'Cybersecurity Policy Writing',
     file: '/works/security-policy-paper.docx',
@@ -1051,19 +1057,21 @@ export default function App() {
                   Funded Research Fellowship &middot; Showcase Dec 2026
                 </p>
                 <p className="text-charcoal/90 text-base leading-relaxed mb-4">
-                  Mentor-guided research asking: when AI agents act on our behalf, how
-                  far do they drift from the set rules and policies with little
-                  oversight, and who loses the most when people trust and check them
-                  less? I call this work Oversight Drift. Borrowing the idea of a
-                  phone's battery health indicator, I built the Oversight Drift
-                  Calculator, a Python prototype that walks ChatGPT through 24 steps
-                  of a novice building an automation, with real problems hidden in
-                  half of them, and scores 0 to 100 how often it says a wrong step is
-                  correct. Culminating in a paper and presentation at the December
-                  2026 Student Research Showcase.
+                  Mentor-guided research asking: when people rely on AI assistants for
+                  steps they do not understand, do the AI's warnings actually reach
+                  them? I call this work Oversight Drift. I built the Oversight Drift
+                  Calculator, a Python tool that walks ChatGPT through a novice
+                  building an automation, with real problems hidden in half the steps.
+                  ChatGPT warned on 62 of 63 problem prompts, but in 44% of replies
+                  the first line sounded like approval and the warning came after,
+                  which I call buried warnings. Borrowing the idea of a phone's battery
+                  health indicator, I then built Chat HP, a Chrome extension for
+                  ChatGPT, Claude, and Gemini that scores a chat's health from 0 to
+                  100 and suggests a new chat when drift builds up. Paper and
+                  presentation at the December 2026 Student Research Showcase.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-5">
-                  {['Python', 'OpenAI API', 'AI Safety', 'Human-in-the-Loop'].map((t) => (
+                  {['Python', 'OpenAI API', 'JavaScript', 'Chrome Extension', 'AI Safety'].map((t) => (
                     <span
                       key={t}
                       className="px-3 py-1 border border-ink/15 text-xs font-medium text-charcoal/80"
@@ -1072,14 +1080,24 @@ export default function App() {
                     </span>
                   ))}
                 </div>
-                <a
-                  href="https://github.com/bree16/Oversight-Drift-Calc"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={btnPrimary}
-                >
-                  <FolderGit2 className="w-4 h-4" /> View Code
-                </a>
+                <div className="flex flex-wrap gap-3">
+                  <a
+                    href="https://github.com/bree16/Chat-HP"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={btnPrimary}
+                  >
+                    <FolderGit2 className="w-4 h-4" /> Chat HP
+                  </a>
+                  <a
+                    href="https://github.com/bree16/Oversight-Drift-Calc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={btnPrimary}
+                  >
+                    <FolderGit2 className="w-4 h-4" /> Drift Calculator
+                  </a>
+                </div>
               </div>
             </Reveal>
             <Reveal delay={0.08}>
@@ -1127,8 +1145,8 @@ export default function App() {
               {
                 title: 'Undergraduate Cybersecurity Researcher',
                 org: 'COVA CCI, Old Dominion University',
-                time: 'Sep 2026 – Present',
-                desc: 'Selected for a competitive, funded research program; studying "Oversight Drift" in AI-assisted workflows under mentor Prof. Teresa Duvall, culminating in a paper and presentation at the Dec. 2026 Student Research Showcase.',
+                time: 'Sep 2026 – Dec 2026',
+                desc: 'Selected for a competitive, funded research program; studied "Oversight Drift" in AI-assisted workflows under mentor Prof. Teresa Duvall. Built the Oversight Drift Calculator and Chat HP, and presented a paper at the Dec. 2026 Student Research Showcase.',
               },
               {
                 title: 'Lead Web Developer & UX Designer',
