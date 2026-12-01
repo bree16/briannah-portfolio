@@ -195,6 +195,8 @@ function DocModal({ doc, onClose }: { doc: WorkDoc | null; onClose: () => void }
   )
 }
 
+const thumbFor = (file: string) => `thumbs/${file.split('/').pop()!.replace(/\.[a-z]+$/i, '')}.jpg`
+
 function DocItem({ d, open, kicker, className = 'lib-card' }: { d: WorkDoc; open: (d: WorkDoc) => void; kicker?: string; className?: string }) {
   const inner = (
     <>
@@ -203,6 +205,7 @@ function DocItem({ d, open, kicker, className = 'lib-card' }: { d: WorkDoc; open
       <span className="doc-title">{d.title}</span>
       <span className="doc-meta">{d.meta}{d.credit ? ` · ${d.credit}` : ''}</span>
       <span className="lib-open">{d.format === 'PDF' ? 'Open PDF ↗' : 'View document'}</span>
+      <span className="lib-peek" aria-hidden="true"><img src={thumbFor(d.file)} alt="" loading="lazy" /></span>
     </>
   )
   return d.format === 'PDF' ? (

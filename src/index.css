@@ -425,3 +425,16 @@ html:not([data-mode='game']), .site:not([data-mode='game']) { --paper: var(--ivo
 @media (max-width: 700px) { .lib { grid-template-columns: 1fr; } }
 [data-mode='game'] .lib-card, [data-mode='game'] .lib-feature { background: #0b0f2a; border-color: #ffd25a55; }
 [data-mode='game'] .lib-search input { border-color: var(--gold); }
+
+/* writing: first-page preview pops out on hover (feature card shows it all the time) */
+.lib-card, .lib-feature { position: relative; }
+.lib-peek { position: absolute; z-index: 20; right: 22px; bottom: calc(100% - 26px); width: 210px; padding: 7px; background: #fff; box-shadow: 0 18px 40px #0003; pointer-events: none; opacity: 0; transform: translateY(10px) rotate(-2deg) scale(.94); transform-origin: bottom right; transition: opacity .18s ease, transform .22s ease; }
+.lib-peek img { width: 100%; max-height: 270px; object-fit: contain; object-position: top; background: #fff; }
+@media (hover: hover) {
+  .lib-card:hover .lib-peek, .lib-card:focus-visible .lib-peek { opacity: 1; transform: translateY(0) rotate(-2deg) scale(1); }
+}
+.lib-feature { padding-right: 230px; min-height: 250px; }
+.lib-feature .lib-peek { opacity: 1; right: 26px; top: 50%; bottom: auto; width: 170px; transform: translateY(-50%) rotate(2deg); box-shadow: 0 12px 28px #0002; }
+.lib-feature:hover .lib-peek { transform: translateY(-50%) rotate(0deg) scale(1.03); }
+@media (max-width: 700px) { .lib-feature { padding-right: 26px; } .lib-feature .lib-peek { display: none; } }
+@media (prefers-reduced-motion: reduce) { .lib-peek { transition: none; } }
