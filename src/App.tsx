@@ -1074,7 +1074,7 @@ export default function App() {
                 </div>
                 <div className="flex flex-wrap gap-3">
                   <a
-                    href="/chathp-demo/"
+                    href="/chathp-demo-upload/chathp-demo/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={btnPrimary}
@@ -1093,7 +1093,7 @@ export default function App() {
               </div>
               <div className="relative h-[760px] border-t border-white/10">
                 <iframe
-                  src="/chathp-demo/"
+                  src="/chathp-demo-upload/chathp-demo/"
                   title="Chat HP interactive demo"
                   className="absolute inset-0 w-full h-full"
                   loading="lazy"
