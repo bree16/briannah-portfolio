@@ -1045,6 +1045,63 @@ export default function App() {
             </div>
           </Reveal>
 
+          {/* Chat HP - interactive demo */}
+          <Reveal className="mb-10">
+            <div className="border border-ink/15 bg-ink text-paper overflow-hidden">
+              <div className="p-8 md:p-10 pb-6 md:pb-6">
+                <span className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-seal mb-4">
+                  <Seal className="w-4 h-4" /> Try It Live
+                </span>
+                <h3 className="font-serif text-2xl md:text-3xl font-semibold mb-4">
+                  Chat HP: A Health Bar for Your AI Chats
+                </h3>
+                <p className="text-bone/85 mb-6 leading-relaxed text-lg">
+                  A browser extension that scores oversight drift between human and AI on
+                  ChatGPT, Claude, and Gemini, and suggests a new chat when the score
+                  decreases. Step through a simulated chat below, switch themes in the
+                  popup, and watch the real scoring react. The chat is simulated; the
+                  scoring is the same code the extension runs.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {['JavaScript', 'Chrome Extension', 'AI Safety', 'Privacy-First'].map((t) => (
+                    <span
+                      key={t}
+                      className="px-3 py-1 border border-white/15 text-xs font-medium text-bone/80"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+                <div className="flex flex-wrap gap-3">
+                  <a
+                    href="/chathp-demo/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={btnPrimary}
+                  >
+                    Open Full Demo <ExternalLink className="w-4 h-4" />
+                  </a>
+                  <a
+                    href="https://github.com/bree16/Chat-HP"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={btnOutlineDark}
+                  >
+                    <FolderGit2 className="w-4 h-4" /> View Code
+                  </a>
+                </div>
+              </div>
+              <div className="relative h-[760px] border-t border-white/10">
+                <iframe
+                  src="/chathp-demo/"
+                  title="Chat HP interactive demo"
+                  className="absolute inset-0 w-full h-full"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </Reveal>
+
           {/* Secondary project cards */}
           <div className="grid md:grid-cols-2 gap-px bg-ink/10 border border-ink/15">
             <Reveal>
