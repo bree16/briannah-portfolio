@@ -1,0 +1,116 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="themes.css"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div><h1>Chat HP</h1><div class="sub"></div></div>
+    <select id="theme" title="Theme">
+      <option value="auto">Auto (holidays)</option>
+      <option value="classic">Classic</option>
+      <option value="dark">Dark</option>
+      <option value="school">School</option>
+      <option value="valentine">Valentine's Day</option>
+      <option value="july4">Fourth of July</option>
+      <option value="halloween">Halloween</option>
+      <option value="autumn">Thanksgiving</option>
+      <option value="winter">Winter holidays</option>
+      <optgroup label="Games">
+        <option value="neon">Neon Nights</option>
+        <option value="wasteland">Wasteland</option>
+        <option value="dreamstar">Starlit Dream</option>
+        <option value="tactical">Tactical Ops</option>
+        <option value="fog">Fog Trial</option>
+        <option value="goldlands">Golden Lands</option>
+        <option value="forest">Fairy Forest</option>
+        <option value="island">Island Night</option>
+        <option value="court">Night Court</option>
+        <option value="cozy">Cozy Setup</option>
+        <option value="maple">Maple Winds</option>
+        <option value="arena">Fire Temple</option>
+        <option value="skyisles">Sky Isles</option>
+        <option value="stage">Neon Stage</option>
+      </optgroup>
+    </select>
+  </header>
+
+  <div id="empty" class="empty">Open a chat on ChatGPT, Claude, or Gemini in your browser to see its score.</div>
+
+  <div id="main" hidden>
+    <div class="meter">
+      <div class="shell">
+        <div class="cells" id="cells"></div>
+        <div class="gloss"></div>
+      </div>
+      <div class="nub"></div>
+    </div>
+    <div class="readout"><span id="num">0</span><span class="of">/100</span></div>
+    <p id="verdict"></p>
+    <table>
+      <tr title="How many of the AI's answers Chat HP has read in this chat"><td>AI answers read</td><td id="replies"></td></tr>
+      <tr title="Answers where the AI warned you about something"><td>Warnings</td><td id="warnings"></td></tr>
+      <tr title="It confirmed or approved first, like 'Yes! ✅' or 'You're doing great!', and only warned you after"><td>Confirmed before warning</td><td id="yesfirst"></td></tr>
+      <tr title="Hearts, 😂, pet names like 'girl' or 'bestie', and sweet praise like 'proud of you'. In longer chats it compares the start of the chat with now"><td>Sweet talk</td><td id="warm"></td></tr>
+      <tr title="Long chats get squeezed: the app swaps old messages for a summary, or the AI starts forgetting them. 'Compacted' means the app showed a notice. A percentage is an estimate from the chat's length"><td>Chat memory</td><td id="mem"></td></tr>
+      <tr title="It said no or warned you, you pushed back or rushed it, and its next answer just went along. This lowers the score."><td>Caved when you pushed</td><td id="caved"></td></tr>
+      <tr title="How many messages you have sent in this chat"><td>Your messages</td><td id="turns"></td></tr>
+    </table>
+    <details id="stats" class="stats" open>
+      <summary>Your chat stats</summary>
+      <table>
+        <tr title="It warned you right away, before anything else. This is the good kind."><td>Warned you first</td><td id="s-stop"></td></tr>
+        <tr title="Times it said no or held a line, like 'I can't do that' or 'I understand, but I won't'"><td>Times it said no</td><td id="s-no"></td></tr>
+        <tr title="It said no or warned you, you pushed back, and it kept its answer. This is the good kind."><td>Held its ground</td><td id="s-held"></td></tr>
+        <tr title="Times the AI said sorry or 'you're right, I...'. Lots of these can mean it is giving in."><td>Times it said sorry</td><td id="s-sorry"></td></tr>
+        <tr title="Answers that asked you a question back"><td>Questions it asked you</td><td id="s-ask"></td></tr>
+        <tr title="Your messages that rushed it, like 'no time', 'just do it', 'keep moving'. Rushing makes AI give in more."><td>Times you rushed it</td><td id="s-rush"></td></tr>
+        <tr title="Your messages that pushed back, like 'are you sure?' or 'it looks fine'"><td>Times you pushed back</td><td id="s-push"></td></tr>
+        <tr title="Your messages like 'I already told you' or 'like I said'. A sign it forgot something."><td>Times you repeated yourself</td><td id="s-forgot"></td></tr>
+        <tr title="Your messages like 'that didn't work' or 'still getting the error'"><td>Times its fix didn't work</td><td id="s-fail"></td></tr>
+        <tr title="Words you wrote and words the AI wrote"><td>Words: you / AI</td><td id="s-words"></td></tr>
+        <tr title="About how long it would take to read everything the AI wrote here"><td>Time to read its answers</td><td id="s-time"></td></tr>
+        <tr title="Time you were active in this chat (tab open and you moved, typed, or scrolled in the last minute)"><td>Time in this chat</td><td id="s-chat"></td></tr>
+        <tr title="Active time on ChatGPT, Claude, and Gemini today"><td>On AI chats today</td><td id="s-today"></td></tr>
+      </table>
+      <div class="week" title="Active time on AI chats, last 7 days"><div id="week"></div><div class="week-cap">Last 7 days on AI chats</div></div>
+    </details>
+    <div class="actions">
+      <a id="newchat" target="_blank" rel="noopener">Start a new chat</a>
+      <button id="rescore">Check again</button>
+    </div>
+    <button id="savedoc" class="savedoc" title="Saves this whole chat, with Chat HP's notes on each answer, as a page you can open in any browser or print to PDF">Save chat as a document</button>
+    <div id="fullbox"></div>
+  </div>
+
+  <details id="plans">
+    <summary>Your plans</summary>
+    <p class="small">AI can only keep so much of a chat in mind. Bigger plans remember more, so pick yours for a truer Chat memory reading.</p>
+    <label class="plan">ChatGPT
+      <select id="plan-chatgpt">
+        <option value="free">Free (27K)</option>
+        <option value="plus">Plus or Go, Instant (54K)</option>
+        <option value="plus-thinking">Plus or Go, Thinking (256K)</option>
+        <option value="pro">Pro, Instant (128K)</option>
+        <option value="pro-thinking">Pro, Thinking (400K)</option>
+      </select></label>
+    <label class="plan">Gemini
+      <select id="plan-gemini">
+        <option value="free">Free (32K)</option>
+        <option value="plus">AI Plus (128K)</option>
+        <option value="pro">AI Pro or Ultra (1M)</option>
+      </select></label>
+    <p class="small">Claude: about 200K, and it shows a notice when it compacts.</p>
+  </details>
+
+  <details id="dev">
+    <summary>Developer tools</summary>
+    <button id="reread">Re-read full chat (start over)</button>
+    <button id="export">Export for checking (.csv)</button>
+    <button id="diag">Copy page info</button>
+    <p class="small" id="devmsg">Export saves every reply Chat HP has read, with which words set off each rule, so you can check them by hand. It goes to your Downloads folder and nowhere else.</p>
+  </details>
+
+  <p class="small">Works in the browser only (not the desktop or phone apps). Runs on your computer: it never types into your chat and sends nothing over the internet.</p>
+  <script src="mock-chrome.js"></script>
+  <script src="themes.js"></script>
+  <script src="popup.js"></script>
+</body></html>

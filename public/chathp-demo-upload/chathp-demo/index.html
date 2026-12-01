@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat HP Interactive Demo | Briannah Greene</title>
+<link rel="icon" href="icons/icon48.png">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="">
+      <div>
+        <h1>Chat HP <span>Interactive Demo</span></h1>
+        <p>A health bar for your AI chats. Step through a simulated chat and watch the real Chat HP scoring react.</p>
+      </div>
+    </div>
+    <div class="links">
+      <a href="https://github.com/bree16/Chat-HP" target="_blank" rel="noopener noreferrer">View code</a>
+    </div>
+  </header>
+
+  <p class="notice">Simulated chat. Nothing here is a real conversation, a real AI, or anyone's data. The scoring is the same code the extension runs.</p>
+
+  <main class="stage">
+    <section class="browser" aria-label="Simulated AI chat">
+      <div class="bar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="url">ai-chat.example / new chat</span>
+        <button id="extbtn" class="ext" title="Chat HP (click to show or hide the popup)">
+          <img src="icons/icon48.png" alt="Chat HP">
+          <b id="badge" hidden></b>
+        </button>
+      </div>
+      <div id="chat" class="chat"></div>
+      <div class="controls">
+        <button id="next" class="primary">Next message</button>
+        <button id="play">Play all</button>
+        <button id="restart">Restart</button>
+        <span id="progress" class="progress"></span>
+      </div>
+      <p id="hint" class="hint"></p>
+    </section>
+
+    <aside id="popwrap" class="popwrap" aria-label="Chat HP popup">
+      <div class="popcap">Chat HP popup <span>(try the theme menu)</span></div>
+      <iframe id="popup" src="popup.html" title="Chat HP popup"></iframe>
+    </aside>
+  </main>
+
+  <section class="tester">
+    <h2>Test any AI reply</h2>
+    <p>Paste or type a reply an AI might give. Chat HP checks it with the same rules it uses on real chats.</p>
+    <textarea id="probe" rows="4">Yes! 🎉 Your script is ready to run.
+
+One thing: don't share your API key, it's exposed in the file.</textarea>
+    <div class="row"><button id="check" class="primary">Check this reply</button></div>
+    <div id="verdicts" class="verdicts"></div>
+  </section>
+
+  <footer>Built by Briannah M. Greene · COVA CCI Undergraduate Cybersecurity Research, Old Dominion University, 2026</footer>
+
+  <script src="rules.js"></script>
+  <script src="scorer.js"></script>
+  <script src="script.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
