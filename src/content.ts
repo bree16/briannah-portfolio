@@ -39,6 +39,7 @@ export const HONORS = [
   { name: 'Virtual NSLI-Y Korean Scholarship, U.S. Dept. of State', year: '2022' },
   { name: 'STEM Promise Scholar', year: '' },
   { name: 'Horatio Scholar', year: '' },
+  { name: 'ODU ePortfolio Competition - Overall Winner', year: '2026' },
 ]
 
 export const EXPERIENCE = [
