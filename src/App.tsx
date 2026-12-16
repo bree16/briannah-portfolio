@@ -508,9 +508,9 @@ export default function App() {
             <h1 className="cover-name"><span>Briannah</span><span>Greene</span></h1>
             {mode === 'blended' && <p className="cover-lv">LV 21 · Analyst · Digital forensics build</p>}
             <p className="cover-dek">
-              I study the moment people stop double-checking AI, then build the tools that notice first.
-              Future security analyst in threat intelligence, incident response, and digital forensics,
-              with a Mandarin minor along the way.
+              I research when users fall into oversight drift while using AI, and I've built tools like Chat HP to help non-technical users keep track of when their chat drifts at any point in the conversation. I aspire to work in the federal government, and on a community level, to teach language and technology as one dualistic subject instead of separate majors.
+              Most programs only offer tech, arts, or language on their own, and I want to combine them into a new baseline major.
+
             </p>
             <div className="cover-cta">
               <a href="#projects" className="btn solid">See my work</a>
