@@ -2,7 +2,7 @@
 // share one set of content.
 
 export const PHOTO: string =
-  import.meta.env.VITE_PHOTO || 'https://sites.wp.odu.edu/briannahgreene/wp-content/uploads/sites/41585/2026/09/YAS02180.jpg'
+  import.meta.env.VITE_PHOTO || '/photos/yas-grad-photo.jpg'
 export const ART = 'chathp-demo-upload/chathp-demo/Chat-HP_art_hold/'
 export const CHATHP_DEMO = 'chathp-demo-upload/chathp-demo/index.html'
 
