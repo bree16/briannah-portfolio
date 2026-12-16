@@ -109,7 +109,7 @@ function BootSequence({ onDone }: { onDone: () => void }) {
         )}
         {phase === 'denied' && <p className="boot-denied">ACCESS DENIED. RETRY.</p>}
         {phase === 'granted' && <p className="boot-granted">Access granted. Loading portfolio...</p>}
-        <p className="boot-hint">esc to skip</p>
+        <button type="button" className="boot-hint boot-skip" onClick={() => setExiting(true)}>esc to skip, or tap here</button>
       </div>
     </motion.div>
   )
