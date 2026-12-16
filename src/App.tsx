@@ -349,7 +349,7 @@ function ProjectBlock({ p, mode, index }: { p: Project; mode: Mode; index: numbe
       <div className="proj-text">
         <div className="proj-top">
           <h3>{p.name}</h3>
-          {mode === 'blended' && <span className="lv-chip">LV {p.lv}</span>}
+          {mode === 'blended' && <img src="/badge-hex.png" alt={`LV ${p.lv}`} className="lv-chip" />}
           {mode === 'blended' && p.badge && <span className="ach-chip">{p.badge === 'Award' ? 'Achievement unlocked' : 'New build'}</span>}
         </div>
         <p className="proj-line">{p.line}</p>
