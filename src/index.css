@@ -35,7 +35,7 @@ img { display: block; max-width: 100%; }
 .boot-prompt input { background: transparent; border: 0; border-bottom: 1px solid #ffd25a80; color: #fff; width: 110px; letter-spacing: .2em; text-transform: uppercase; font: inherit; outline: none; caret-color: var(--red); }
 .boot-denied { color: #ff6b6b; font-size: 12px; }
 .boot-granted { color: var(--red); font-weight: 700; }
-.boot-hint { color: #ffffff4d; font-size: 11px; margin-top: 18px; }
+.boot-hint { color: #ffffff4d; font-size: 11px; margin-top: 18px; } .boot-skip { background: none; border: 0; padding: 10px 14px; cursor: pointer; font: inherit; color: inherit; text-decoration: underline; -webkit-tap-highlight-color: transparent; }
 
 /* ---------- top bar ---------- */
 .topbar { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 22px; padding: 12px 40px; background: #F5F0E6ee; backdrop-filter: blur(8px); border-bottom: 3px solid var(--ink); }
