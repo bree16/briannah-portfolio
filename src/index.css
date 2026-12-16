@@ -78,8 +78,8 @@ img { display: block; max-width: 100%; }
 .cover-issue { display: flex; flex-wrap: wrap; gap: 8px 28px; font: 700 15px var(--body); margin: 0 0 auto; }
 .cover-name { margin: 40px 0 0; font: clamp(96px, 15vw, 210px)/0.82 var(--display); text-transform: uppercase; letter-spacing: -2px; position: relative; z-index: 2; }
 .cover-name span { display: block; }
-.cover-lv { margin: 18px 0 0; font: 14px var(--game); display: inline-block; align-self: flex-start; background: var(--gold); border: 2px solid var(--ink); padding: 6px 10px; }
-.cover-dek { font-size: 21px; line-height: 1.45; max-width: 560px; margin: 26px 0 0; }
+.cover-lv { margin: 18px 0 0; font: 700 13px var(--game); letter-spacing: 1.5px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; background: linear-gradient(180deg, #ffe085 0%, var(--gold) 55%, #e2ad33 100%); border: 2px solid var(--ink); padding: 7px 14px 7px 10px; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%); box-shadow: 3px 3px 0 var(--ink); }
+.cover-lv::before { content: '\25C6'; font-size: 9px; margin-right: -2px; opacity: .55; } .cover-dek { font-size: 21px; line-height: 1.45; max-width: 560px; margin: 26px 0 0; }
 .cover-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .cover-photo { position: relative; background: #111; }
 .cover-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 25%; filter: grayscale(1) contrast(1.08); }
