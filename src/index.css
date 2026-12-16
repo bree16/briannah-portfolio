@@ -58,8 +58,8 @@ img { display: block; max-width: 100%; }
 }
 
 /* ---------- shared bits ---------- */
-.bar { display: inline-block; vertical-align: middle; width: 100%; height: 12px; border: 2px solid var(--ink); background: transparent; }
-.bar i { display: block; height: 100%; background: var(--ink); }
+.bar { display: inline-block; vertical-align: middle; width: 100%; height: 20px; background-image: url('/bar-track.png'); background-size: 100% 100%; background-repeat: no-repeat; }
+.bar i { display: block; height: 100%; background-image: url('/bar-red.png'); background-size: 100% 100%; background-repeat: no-repeat; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border: 2px solid var(--ink); font-weight: 700; text-decoration: none; background: transparent; }
 .btn.solid { background: var(--ink); color: #fff; }
 .btn:hover { background: var(--red); border-color: var(--red); color: #fff; }
@@ -78,7 +78,7 @@ img { display: block; max-width: 100%; }
 .cover-issue { display: flex; flex-wrap: wrap; gap: 8px 28px; font: 700 15px var(--body); margin: 0 0 auto; }
 .cover-name { margin: 40px 0 0; font: clamp(96px, 15vw, 210px)/0.82 var(--display); text-transform: uppercase; letter-spacing: -2px; position: relative; z-index: 2; }
 .cover-name span { display: block; }
-.cover-lv { margin: 18px 0 0; font: 700 13px var(--game); letter-spacing: 1.5px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; background: linear-gradient(180deg, #ffe085 0%, var(--gold) 55%, #e2ad33 100%); border: 2px solid var(--ink); padding: 7px 14px 7px 10px; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%); box-shadow: 3px 3px 0 var(--ink); }
+.cover-lv { margin: 18px 0 0; font: 700 13px var(--game); letter-spacing: 1.5px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; background: linear-gradient(180deg, #ffe085 0%, var(--gold) 55%, #e2ad33 100%); border: 1px solid #00000033; padding: 7px 16px; border-radius: 999px; box-shadow: 2px 2px 0 #12121233; }
 .cover-lv::before { content: '\25C6'; font-size: 9px; margin-right: -2px; opacity: .55; } .cover-dek { font-size: 21px; line-height: 1.45; max-width: 560px; margin: 26px 0 0; }
 .cover-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .cover-photo { position: relative; background: #111; }
@@ -122,7 +122,7 @@ img { display: block; max-width: 100%; }
 .proj.flip .proj-text { order: 2; }
 .proj-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .proj h3 { margin: 0; font: clamp(40px, 5vw, 64px)/0.92 var(--display); text-transform: uppercase; }
-.lv-chip { font: 13px var(--game); background: var(--gold); border: 2px solid var(--ink); padding: 4px 8px; }
+.lv-chip { height: 30px; width: auto; display: inline-block; }
 .ach-chip { font: 12px var(--game); color: var(--red); }
 .proj-line { font-weight: 700; margin: 12px 0 0; }
 .proj-body { font-size: 18px; line-height: 1.6; margin: 14px 0; }
@@ -197,8 +197,8 @@ img { display: block; max-width: 100%; }
 /* =================================================================
    BLENDED: the portfolio look plus game touches (chips, bars, HP)
    ================================================================= */
-[data-mode='blended'] .skill .bar i { background: var(--ink); }
-[data-mode='blended'] .hp .bar i { background: var(--green); }
+
+
 
 /* =================================================================
    GAME: full game-menu style
@@ -211,8 +211,8 @@ img { display: block; max-width: 100%; }
 [data-mode='game'] .mode-switch, [data-mode='game'] .mode-switch button + button { border-color: var(--gold); }
 [data-mode='game'] .mode-switch button { font-family: var(--label); text-transform: uppercase; letter-spacing: 1px; }
 [data-mode='game'] .mode-switch button.on { background: var(--gold); color: #05071a; }
-[data-mode='game'] .bar { border: 1px solid #ffffff66; background: #1b1d33; }
-[data-mode='game'] .bar i { background: linear-gradient(#7cf08e, #2e9e48); }
+
+
 [data-mode='game'] .btn { border-color: var(--gold); color: var(--gold); font-family: var(--label); text-transform: uppercase; letter-spacing: 1px; }
 [data-mode='game'] .btn.solid { background: var(--gold); color: #05071a; }
 [data-mode='game'] .btn:hover { background: var(--red); border-color: var(--red); color: #fff; }
